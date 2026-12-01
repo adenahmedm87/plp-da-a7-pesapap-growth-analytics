@@ -4,6 +4,12 @@
 
 Analyse the supplied synthetic Kenyan digital-payments data using SQLite and Python: validate signup chronology, calculate precisely defined KPIs, segment users with RFM, assess first-transaction cohort retention and evaluate the simplified onboarding experiment.
 
+## Required analysis and reproducibility files
+
+- [Root .gitignore](.gitignore): excludes generated databases and CSVs.
+- [Executed notebook](pesapap_analysis.ipynb): the KPI dictionary, RFM and retention tables appear directly after validation, before detailed SQL results.
+- [Complete customer metrics tables](reports/customer_metrics.md): scorecard, full dictionary, RFM counts/value shares, retention matrix and cell-coverage flags.
+
 ## Headline recommendation
 
 Hold unconditional rollout pending investigation of the 50:50 allocation warning (1,443 A versus 1,557 B; sample-ratio p=0.0374), then consider a staged rollout if assignment integrity and operational guardrails are confirmed. Conversion increases from **10.46% to 13.81%**, a **3.34 percentage-point** absolute lift (**31.96% relative**); two-sided Pearson chi-square **p=0.00517**, with a **95% absolute-lift interval of 1.01–5.67 points**. This implies about **334 extra conversions per 10,000 comparable users**, not a profit forecast. These are synthetic results, not evidence from a live PesaPap experiment.

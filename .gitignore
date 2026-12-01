@@ -1,5 +1,7 @@
+# Generated databases and CSV inputs; regenerate with generate_data.py
 *.db
 *.db-*
+*.csv
 users.csv
 transactions.csv
 experiment.csv
